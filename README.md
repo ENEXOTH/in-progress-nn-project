@@ -1,1 +1,1 @@
-just a place fo wip project
+just a place for wip project
